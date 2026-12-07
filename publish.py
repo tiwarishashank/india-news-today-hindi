@@ -23,7 +23,7 @@ DESC=("भारत की ताज़ा ख़बरें रोज़, द�
       "यह नैरेशन माइक्रोसॉफ़्ट एज़्योर टेक्स्ट-टू-स्पीच से एआई द्वारा तैयार किया गया है। "
       "Narration is AI-generated using Microsoft Azure text-to-speech.")
 OPENING="ये है इंडिया न्यूज़ टुडे, निशा के साथ।"
-CLOSING="शो को फॉलो कीजिए, ताकि आप अपनी रोज़ की इंडिया ब्रीफिंग न चूकें। यह था इंडिया न्यूज़ टुडे। मैं निशा।"
+CLOSING="शो को फॉलो कीजिए, ताकि आप अपनी रोज़ की इंडिया ब्रीफिंग न चूकें। ये था इंडिया न्यूज़ टुडे। मैं निशा।"
 MIN_WORDS,MAX_WORDS,MAX_SEC=400,620,238
 # ---- CONFIG: after voicing, transcribe the MP3 with Azure speech-to-text (tools/stt_check.py) and re-voice up to VERIFY_TRIES times
 # ---- if the word error rate is above WER_ACCEPT percent; the best take is kept. Set VERIFY_TRIES=1 to skip re-voicing.

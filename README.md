@@ -24,7 +24,7 @@ cd /workspace/india-news-today-hindi && python3 publish.py scripts/2026-12-06.tx
 
 ## Script rules
 - First line: `ये है इंडिया न्यूज़ टुडे, निशा के साथ। आज <वार>, <तारीख> है।`
-- Last line: `शो को फॉलो कीजिए, ताकि आप अपनी रोज़ की इंडिया ब्रीफिंग न चूकें। यह था इंडिया न्यूज़ टुडे। मैं निशा।`
+- Last line: `शो को फॉलो कीजिए, ताकि आप अपनी रोज़ की इंडिया ब्रीफिंग न चूकें। ये था इंडिया न्यूज़ टुडे। मैं निशा।`
 - 400 to 460 words on a normal day. `publish.py` stops above 620 words and warns above 4:00 of audio. Do not use the word for morning (most listeners are not on Indian morning time).
 - 4 to 7 stories from the last 24 hours: politics, business and markets, entertainment, cricket. No exact Sensex or Nifty levels. The rupee rate is exact, written like `93 रुपये 3 पैसे`. Write large amounts as `28 करोड़ 90 लाख`.
 - Write `टी-ट्वेंटी` (not T20). Write the headline with no colons.
