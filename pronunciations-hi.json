@@ -1,0 +1,9 @@
+{
+ "_note": "Pronunciation fixes applied by publish.py before speech (Hindi show). Each rule: 'word' (exact word, not part of a longer word) plus either 'alias' (spoken respelling via <sub>) or 'ipa' (<phoneme>). Add a rule when a word is misread, then re-run tools/stt_check.py. Tested Dec 6, 2026 with Aarti Dragon HD speaking hi-IN: plain रेपो was heard as रिपो in about half of runs; IPA ɾeːpoː was heard correctly in 10 of 12 runs. The respelling 'रे पो' was split into 'रेप ओ' in the full episode, so it is not used.",
+ "rules": [
+  {
+   "word": "रेपो",
+   "ipa": "ɾeːpoː"
+  }
+ ]
+}
