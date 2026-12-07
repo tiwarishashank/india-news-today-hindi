@@ -1,74 +1,82 @@
 #!/usr/bin/env python3
-"""Render cover-navy.jpg (3000x3000) for India News Today Hindi: same navy/white/gold style as the English cover.
+"""Render cover-navy.jpg (3000x3000) for India News Today Hindi, mirroring the English India News Today cover.
 
-Title size hierarchy mirrors the English cover (smaller INDIA / large NEWS / smaller TODAY):
-इंडिया and टुडे are relatively smaller, न्यूज़ is much larger. Devanagari is not letter-spaced
-(that would break the shirorekha). Layout uses real glyph ink boxes so matras and the nukta sit correctly.
+Layout (identical positions to the English cover /workspace/india-news-now/cover-navy.jpg):
+  - nothing above the title
+  - three-line title, centred: इंडिया (smaller) / न्यूज़ (large) / टुडे (smaller), ink band y 800..1784
+  - the English gold waveform, y 1809..2056
+  - "HINDI EDITION" in gold between the two gold side lines, cap band y 2120..2200 (where English says DAILY BULLETIN)
+
+tools/cover-base.png is the English cover with its white title and the "DAILY BULLETIN" letters removed,
+so the navy background, waveform and the two bottom side lines are pixel-identical to the English cover.
+The Devanagari title keeps the relative sizes of the previous Hindi cover (font sizes 290 / 620 / 270,
+Noto Sans Devanagari ExtraBold), scaled uniformly (x0.768) so the stack fits the English title band.
+"HINDI EDITION" is Archivo SemiBold (wght 600) with 18 px letter spacing, matching the English label.
 """
-import math, random
 from pathlib import Path
+import numpy as np
 from PIL import Image, ImageDraw, ImageFont
-OUT=Path(__file__).resolve().parent.parent/"cover-navy.jpg"
+
+HERE=Path(__file__).resolve().parent
+OUT=HERE.parent/"cover-navy.jpg"
+BASE=HERE/"cover-base.png"
 W=H=3000
-NAVY=(0,20,53); WHITE=(255,255,255); GOLD=(222,176,76)
+S=4  # supersampling for crisp text
+WHITE=(255,255,255); GOLD=(222,178,80)
 DEV="/usr/share/fonts/truetype/sand-box/google/Noto Sans Devanagari/NotoSansDevanagari-VariableFont_wdth,wght.ttf"
-LAT="/usr/share/fonts/truetype/sand-box/google/Noto Sans/NotoSans-VariableFont_wdth,wght.ttf"
-def font(path,size,weight):
-    f=ImageFont.truetype(path,size,layout_engine=ImageFont.Layout.RAQM)
+ARCH="/usr/share/fonts/truetype/sand-box/google/Archivo/Archivo-VariableFont_wdth,wght.ttf"
+
+def vfont(path,size,weight):
+    f=ImageFont.truetype(path,int(round(size)),layout_engine=ImageFont.Layout.RAQM)
     vals=[]
     for a in f.get_variation_axes():
         n=a["name"]; n=n.decode() if isinstance(n,bytes) else n
         vals.append(weight if n=="Weight" else a["maximum"])
     f.set_variation_by_axes(vals); return f
-img=Image.new("RGB",(W,H),NAVY); d=ImageDraw.Draw(img)
-def centered(text,y,f,fill,tracking=0):
-    if tracking:
-        widths=[d.textlength(c,font=f) for c in text]; total=sum(widths)+tracking*(len(text)-1)
-        x=(W-total)/2
-        for c,w in zip(text,widths): d.text((x,y),c,font=f,fill=fill); x+=w+tracking
-        return total
-    w=d.textlength(text,font=f); d.text(((W-w)/2,y),text,font=f,fill=fill); return w
-# top label (kept; English cover has no equivalent, so this sits in the upper margin)
-f_lab=font(LAT,150,700)
-tw=centered("HINDI  EDITION",340,f_lab,GOLD,tracking=36)
-lx=(W-tw)/2
-d.line([(lx-420,430),(lx-120,430)],fill=GOLD,width=8); d.line([(lx+tw+120,430),(lx+tw+420,430)],fill=GOLD,width=8)
-# Devanagari title: size hierarchy matches English INDIA / NEWS / TODAY (~1.8x mid-word height)
-# Sizes chosen so ink-box height ratios are close to the English cover (248 / 431 / 230).
+
+def ink_box(text,f,tracking=0):
+    """Ink box of text relative to the 'ls' (left baseline) anchor, in the font's own pixels.
+    Whole string is shaped at once (needed for Devanagari conjuncts, matras and the nukta)."""
+    tmp=Image.new("L",(16000,4000),0); dd=ImageDraw.Draw(tmp)
+    dd.text((2000,2500),text,font=f,fill=255,anchor="ls")
+    a=np.array(tmp)>127; ys,xs=np.where(a)
+    extra=tracking*(len(text)-1)
+    return xs.min()-2000, ys.min()-2500, xs.max()-2000+extra, ys.max()-2500
+
+def draw_ink(d,text,f,cx,ink_top,fill,tracking=0):
+    """Draw text horizontally centred on cx with its ink top at ink_top (big-canvas px)."""
+    x0,y0,x1,y1=ink_box(text,f,tracking)
+    ax=cx-(x0+x1+1)/2; ay=ink_top-y0
+    if not tracking:
+        d.text((ax,ay),text,font=f,fill=fill,anchor="ls"); return
+    # Latin only: per-character placement for letter spacing (anchor 'ls' ignores kerning)
+    x=ax-x0
+    for c in text:
+        d.text((x,ay),c,font=f,fill=fill,anchor="ls"); x+=d.textlength(c,font=f)+tracking
+
+base=Image.open(BASE).convert("RGB")
+big=base.resize((W*S,H*S),Image.NEAREST)
+d=ImageDraw.Draw(big)
+
+# Devanagari title
 lines=("इंडिया","न्यूज़","टुडे")
-sizes=(290, 620, 270)
-fonts=[font(DEV,sz,800) for sz in sizes]
-boxes=[d.textbbox((0,0),l,font=f,anchor="la") for l,f in zip(lines,fonts)]
-GAP=48  # English gaps between title words are ~40px; a touch more for Devanagari descenders
-title_h=sum(b[3]-b[1] for b in boxes)+GAP*(len(lines)-1)
-# Place the title stack so it occupies a similar mid-canvas band as the English cover (ink ~800-1784).
-# Leave room under HINDI EDITION and above the waveform / WITH NISHA.
-TOP=780
-y=TOP
-for l,f,b in zip(lines,fonts,boxes):
-    w=b[2]-b[0]; d.text(((W-w)/2-b[0],y-b[1]),l,font=f,fill=WHITE)
-    y+=(b[3]-b[1])+GAP
-title_bottom=y-GAP
-# waveform, immediately under टुडे like the English cover
-random.seed(7)
-wave_h=200
-cy=int(title_bottom+40+wave_h/2)
-n=118; span=2300; x0=(W-span)/2
-for i in range(n):
-    t=i/(n-1); env=math.sin(math.pi*t)**1.3
-    h=(18+random.random()*150*env+ (60*env if i%7==0 else 0))
-    x=x0+t*span
-    d.line([(x,cy-h),(x,cy+h)],fill=GOLD,width=11)
-d.line([(220,cy),(x0-40,cy)],fill=GOLD,width=6); d.line([(x0+span+40,cy),(W-220,cy)],fill=GOLD,width=6)
-# with Nisha, close under the waveform like English "DAILY BULLETIN"
-f_sub=font(LAT,120,700)
-sub_y=cy+wave_h/2+70
-tw=centered("WITH NISHA",sub_y,f_sub,GOLD,tracking=34)
-lx=(W-tw)/2
-line_y=sub_y+70
-d.line([(560,line_y),(lx-90,line_y)],fill=GOLD,width=6); d.line([(lx+tw+90,line_y),(W-560,line_y)],fill=GOLD,width=6)
-img.save(OUT,"JPEG",quality=92,subsampling=0,optimize=True)
-print("wrote",OUT,img.size)
-print("title ink start", TOP, "title_bottom", title_bottom, "waveform cy", cy, "nisha y", sub_y)
-for l,b in zip(lines,boxes):
-    print(l, "h", b[3]-b[1], "w", b[2]-b[0])
+rel=(290,620,270)          # relative sizes from the previous Hindi cover
+SCALE=0.7678               # uniform scale so the stack fills the English title band
+GAP=38                     # gap between title lines (English gaps are 40 and 36)
+y=800
+for l,r in zip(lines,rel):
+    f=vfont(DEV,r*SCALE*S,800)
+    b=ink_box(l,f)
+    draw_ink(d,l,f,1500*S,y*S,WHITE)
+    y+=(b[3]-b[1]+1)/S+GAP
+
+# HINDI EDITION label
+LABEL="HINDI EDITION"; TR=18; CAP_TOP=2120; CAP_H=81
+probe=vfont(ARCH,400*S,600); pb=ink_box("HINDI",probe)
+size=400*S*CAP_H/(pb[3]-pb[1]+1)
+fl=vfont(ARCH,size*S,600)   # size is in final px; big canvas is S times larger
+draw_ink(d,LABEL,fl,1500*S,CAP_TOP*S,GOLD,tracking=TR*S)
+
+img=big.resize((W,H),Image.LANCZOS)
+img.save(OUT,"JPEG",quality=90,subsampling=0,optimize=True)
+print("wrote",OUT,img.size,OUT.stat().st_size,"bytes")
