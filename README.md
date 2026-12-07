@@ -23,7 +23,7 @@ cd /workspace/india-news-today-hindi && python3 publish.py scripts/2026-12-06.tx
 - Speech-to-text report for each episode: `python3 tools/stt_check.py episodes/DATE.mp3 scripts/DATE.txt --json qa/stt-DATE.json`, saved in `qa/`.
 
 ## Script rules
-- First line: `यह है इंडिया न्यूज़ टुडे, निशा के साथ। आज <वार>, <तारीख> है।`
+- First line: `ये है इंडिया न्यूज़ टुडे, निशा के साथ। आज <वार>, <तारीख> है।`
 - Last line: `शो को फॉलो कीजिए, ताकि आप अपनी रोज़ की इंडिया ब्रीफिंग न चूकें। यह था इंडिया न्यूज़ टुडे। मैं निशा।`
 - 400 to 460 words on a normal day. `publish.py` stops above 620 words and warns above 4:00 of audio. Do not use the word for morning (most listeners are not on Indian morning time).
 - 4 to 7 stories from the last 24 hours: politics, business and markets, entertainment, cricket. No exact Sensex or Nifty levels. The rupee rate is exact, written like `93 रुपये 3 पैसे`. Write large amounts as `28 करोड़ 90 लाख`.
