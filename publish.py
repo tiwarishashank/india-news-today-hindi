@@ -141,7 +141,7 @@ def build_feed(eps):
     <pubDate>{e['pubDate']}</pubDate>
     <enclosure url="{episode_mp3_url(e['date'])}" length="{e['length']}" type="audio/mpeg"/>
     <itunes:duration>{e['duration']}</itunes:duration>
-    <itunes:image href="{BASE}cover-navy.jpg"/>
+    <itunes:image href="{BASE}cover-hindi-v2.jpg"/>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:explicit>false</itunes:explicit>
   </item>""")
@@ -159,8 +159,8 @@ def build_feed(eps):
   <itunes:author>{x(AUTHOR)}</itunes:author>
   <managingEditor>{EMAIL} ({x(AUTHOR)})</managingEditor>
   <itunes:owner><itunes:name>{x(AUTHOR)}</itunes:name><itunes:email>{EMAIL}</itunes:email></itunes:owner>
-  <itunes:image href="{BASE}cover-navy.jpg"/>
-  <image><url>{BASE}cover-navy.jpg</url><title>{x(TITLE)}</title><link>{BASE}</link></image>
+  <itunes:image href="{BASE}cover-hindi-v2.jpg"/>
+  <image><url>{BASE}cover-hindi-v2.jpg</url><title>{x(TITLE)}</title><link>{BASE}</link></image>
   <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>

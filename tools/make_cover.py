@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Render cover-navy.jpg (3000x3000) for India News Today Hindi, mirroring the English India News Today cover.
+"""Render cover-hindi-v2.jpg (3000x3000) for India News Today Hindi, mirroring the English India News Today cover.
 
-Layout (identical positions to the English cover /workspace/india-news-now/cover-navy.jpg):
+Layout (identical positions to the English cover /workspace/india-news-now/cover-hindi-v2.jpg):
   - nothing above the title
   - three-line title, centred: इंडिया (smaller) / न्यूज़ (large) / टुडे (smaller), ink band y 800..1784
   - the English gold waveform, y 1809..2056
@@ -18,7 +18,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 HERE=Path(__file__).resolve().parent
-OUT=HERE.parent/"cover-navy.jpg"
+OUT=HERE.parent/"cover-hindi-v2.jpg"
 BASE=HERE/"cover-base.png"
 W=H=3000
 S=4  # supersampling for crisp text
