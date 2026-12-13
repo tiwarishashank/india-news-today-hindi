@@ -8,7 +8,7 @@
   <itunes:summary>भारत की ताज़ा ख़बरें रोज़, दो-तीन मिनट या उससे ज़्यादा में। इंडिया न्यूज़ टुडे हिंदी राजनीति, कारोबार और बाज़ार, मनोरंजन और क्रिकेट का संक्षिप्त रोज़ाना बुलेटिन है। होस्ट हैं निशा। ख़बरें प्रतिष्ठित भारतीय समाचार स्रोतों से ली जाती हैं और जाँच के बाद ही आती हैं। निशा एआई आवाज़ वाली न्यूज़रीडर हैं।</itunes:summary>
   <language>hi</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Sat, 12 Dec 2026 15:21:48 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 15:19:32 +0000</lastBuildDate>
   <itunes:author>India News Today Hindi</itunes:author>
   <managingEditor>shashank.iitb@gmail.com (India News Today Hindi)</managingEditor>
   <itunes:owner><itunes:name>India News Today Hindi</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD speaking hi-IN). -->
+  <item>
+    <title>भारत-कनाडा व्यापार समझौता पूरा, मियामी में ट्रंप से मिलेंगे मोदी | रवि, 13 दिसंबर</title>
+    <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-13.html</link>
+    <description>भारत और कनाडा ने मुक्त व्यापार समझौते पर बातचीत पूरी कर ली है। प्रधानमंत्री नरेंद्र मोदी और कनाडा के प्रधानमंत्री मार्क कार्नी ने शनिवार को ओटावा में इसका एलान किया। बिज़नेस स्टैंडर्ड के मुताबिक़ कनाडा क़रीब अट्ठानवे प्रतिशत टैरिफ़ लाइनों पर शुल्क ख़त्म करेगा, जबकि भारत क़रीब चौरासी प्रतिशत पर शुल्क घटाएगा। डेयरी, पोल्ट्री, अनाज, सोना और गाड़ियां इस समझौते से बाहर रखी गई हैं। कनाडा पंद्रह साल में…</description>
+    <itunes:summary>भारत और कनाडा ने मुक्त व्यापार समझौते पर बातचीत पूरी कर ली है। प्रधानमंत्री नरेंद्र मोदी और कनाडा के प्रधानमंत्री मार्क कार्नी ने शनिवार को ओटावा में इसका एलान किया। बिज़नेस स्टैंडर्ड के मुताबिक़ कनाडा क़रीब अट्ठानवे प्रतिशत टैरिफ़ लाइनों पर शुल्क ख़त्म करेगा, जबकि भारत क़रीब चौरासी प्रतिशत पर शुल्क घटाएगा। डेयरी, पोल्ट्री, अनाज, सोना और गाड़ियां इस समझौते से बाहर रखी गई हैं। कनाडा पंद्रह साल में…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today Hindi)</author>
+    <itunes:author>India News Today Hindi</itunes:author>
+    <guid isPermaLink="false">india-news-today-hindi-2026-12-13</guid>
+    <pubDate>Sun, 13 Dec 2026 07:15:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-13.mp3" length="2334764" type="audio/mpeg"/>
+    <itunes:duration>00:03:15</itunes:duration>
+    <itunes:image href="https://tiwarishashank.github.io/india-news-today-hindi/cover-hindi-v2.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>परिसीमन और महिला आरक्षण क़ानून लागू, कनाडा में मोदी | शनि, 12 दिसंबर</title>
     <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-12.html</link>
