@@ -1,9 +1,21 @@
 {
- "_note": "Pronunciation fixes applied by publish.py before speech (Hindi show). Each rule: 'word' (exact word, not part of a longer word) plus either 'alias' (spoken respelling via <sub>) or 'ipa' (<phoneme>). Add a rule when a word is misread, then re-run tools/stt_check.py. Tested Dec 6, 2026 with Aarti Dragon HD speaking hi-IN: plain रेपो was heard as रिपो in about half of runs; IPA ɾeːpoː was heard correctly in 10 of 12 runs. The respelling 'रे पो' was split into 'रेप ओ' in the full episode, so it is not used. Opening 'यह है' was heard as 'yuh hai'; changing the fixed opening (only) to 'ये है' is heard as 'yay hai' in 3 of 3 Aarti HD takes. An IPA rule यह→jeː also yielded 'ये' in 3 of 3 opening takes, but it also flipped mid-sentence यह (e.g. 'यह निर्णय' → 'ये निर्णय'), so no global यह rule was added. IPA jɛː was unreliable (extra 'ही' or 'या'). Closing was later changed to 'ये था' (same opening-only text treatment, no global यह rule).",
+ "_note": "Pronunciation fixes applied by publish.py before speech (Hindi show). Each rule: 'word' (exact word, not part of a longer word) plus either 'alias' (spoken respelling via <sub>) or 'ipa' (<phoneme>). Add a rule when a word is misread, then re-run tools/stt_check.py. Tested Dec 6, 2026 with Aarti Dragon HD speaking hi-IN: plain रेपो was heard as रिपो in about half of runs; IPA ɾeːpoː was heard correctly in 10 of 12 runs. The respelling 'रे पो' was split into 'रेप ओ' in the full episode, so it is not used. Opening 'यह है' was heard as 'yuh hai'; changing the fixed opening (only) to 'ये है' is heard as 'yay hai' in 3 of 3 Aarti HD takes. An IPA rule यह→jeː also yielded 'ये' in 3 of 3 opening takes, but it also flipped mid-sentence यह (e.g. 'यह निर्णय' → 'ये निर्णय'), so no global यह rule was added. IPA jɛː was unreliable (extra 'ही' or 'या'). Closing was later changed to 'ये था' (same opening-only text treatment, no global यह rule). Dec 14, 2026: Shashank heard क़रीब as 'creeb' and the sign-off चूकें as 'chuke' (short u). Azure hi-IN STT writes both spellings as करीब and चूकें/चूके either way, so takes were also checked with a phoneme recognizer (wav2vec2 espeak) and by measuring the vowel length on the spectrogram. Baseline: क़रीब came out as kriːb/kliːb (no vowel after k) in 4 of 4 takes and in the Dec 13 and Dec 14 script paragraphs; plain करीब was already ka-riːb. IPA kəɾiːb on both spellings gave ka-riːb in 9 of 9 word occurrences (3 takes x 3), and in the Dec 13/Dec 14 paragraphs in 5 of 6 occurrences (one heard as ke-ib). Also tried: IPA kaɾiːb (STT once split it as 'का रिब'), IPA qəɾiːb (one kriːb), alias क़रीब to करीब (worked, but only covers one spelling), alias क-रीब (worked, 9 of 9), alias क रीब with a space (STT split it into 'का रिब' / 'कर रीब'), alias करिब (short i). Sign-off: the old matcher treated the danda । as a word character, so no rule could ever match चूकें।; publish.py now excludes । and ॥ from word characters. Baseline u in चूकें lasted about 65-90 ms. Alias चूकें to चूूकें (doubled uu matra) lengthened it to about 140-165 ms with long uː in 5 of 5 takes, and kept the nasal ending. Alias चूँकें also lengthened it (5 of 5) but the phoneme recognizer heard an extra ng before k in 3 takes and STT once heard छूके. Other aliases that lengthened it: चूंकें, चूकेंं, चू कें (STT once wrote चूकेें). No change with चूकेँ, चू-कें, चूऽकें, or IPA tʃuːkeː / tʃuːkẽː (precomposed ẽ is rejected with HTTP 400). चूकेन and चूँकेन added an n sound (चुकेन).",
  "rules": [
   {
    "word": "रेपो",
    "ipa": "ɾeːpoː"
+  },
+  {
+   "word": "करीब",
+   "ipa": "kəɾiːb"
+  },
+  {
+   "word": "क़रीब",
+   "ipa": "kəɾiːb"
+  },
+  {
+   "word": "चूकें",
+   "alias": "चूूकें"
   }
  ]
 }

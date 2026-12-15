@@ -49,7 +49,9 @@ def pronounce(t):
     for r in json.load(open(PRON_FILE,encoding="utf-8")).get("rules",[]):
         w=re.escape(r["word"])
         rep=(lambda m: f'<sub alias="{r["alias"]}">{m.group(0)}</sub>') if r.get("alias") else (lambda m: f'<phoneme alphabet="ipa" ph="{r["ipa"]}">{m.group(0)}</phoneme>')
-        t=re.sub(rf"(?<![\u0900-\u097FA-Za-z<\"]){w}(?![\u0900-\u097FA-Za-z>\"])",rep,t)
+        # Word characters: the Devanagari block except danda/double danda (U+0964/U+0965), so a word right before "।" (e.g. the sign-off चूकें।) still matches.
+        L=r"\u0900-\u0963\u0966-\u097F"
+        t=re.sub(rf"(?<![{L}A-Za-z<\"]){w}(?![{L}A-Za-z>\"])",rep,t)
     return t
 def ssml(paras):
     body='<break time="700ms"/>'.join(pronounce(html.escape(p,quote=False)) for p in paras)
