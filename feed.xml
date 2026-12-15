@@ -8,7 +8,7 @@
   <itunes:summary>भारत की ताज़ा ख़बरें रोज़, दो-तीन मिनट या उससे ज़्यादा में। इंडिया न्यूज़ टुडे हिंदी राजनीति, कारोबार और बाज़ार, मनोरंजन और क्रिकेट का संक्षिप्त रोज़ाना बुलेटिन है। होस्ट हैं निशा। ख़बरें प्रतिष्ठित भारतीय समाचार स्रोतों से ली जाती हैं और जाँच के बाद ही आती हैं। निशा एआई आवाज़ वाली न्यूज़रीडर हैं।</itunes:summary>
   <language>hi</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Mon, 14 Dec 2026 15:19:31 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 15:18:04 +0000</lastBuildDate>
   <itunes:author>India News Today Hindi</itunes:author>
   <managingEditor>shashank.iitb@gmail.com (India News Today Hindi)</managingEditor>
   <itunes:owner><itunes:name>India News Today Hindi</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD speaking hi-IN). -->
+  <item>
+    <title>भारत-अमेरिका व्यापार समझौता, बंगाल खदान में फंसे 57 मज़दूर | मंगल, 15 दिसंबर</title>
+    <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-15.html</link>
+    <description>भारत और अमेरिका ने अंतरिम व्यापार समझौते पर बातचीत के काफ़ी हद तक पूरा होने का एलान किया है। फ़्लोरिडा में जी-ट्वेंटी शिखर सम्मेलन के दौरान नरेंद्र मोदी और डॉनल्ड ट्रंप की मौजूदगी में वाणिज्य मंत्री पीयूष गोयल और अमेरिकी व्यापार प्रतिनिधि जेमिसन ग्रीयर ने दस्तावेज़ पर दस्तख़त किए। इंडियन एक्सप्रेस के मुताबिक़ भारत के पात्र सामान पर अमेरिका में 17 प्रतिशत शुल्क लगेगा, जो बांग्लादेश, इंडोनेशिया…</description>
+    <itunes:summary>भारत और अमेरिका ने अंतरिम व्यापार समझौते पर बातचीत के काफ़ी हद तक पूरा होने का एलान किया है। फ़्लोरिडा में जी-ट्वेंटी शिखर सम्मेलन के दौरान नरेंद्र मोदी और डॉनल्ड ट्रंप की मौजूदगी में वाणिज्य मंत्री पीयूष गोयल और अमेरिकी व्यापार प्रतिनिधि जेमिसन ग्रीयर ने दस्तावेज़ पर दस्तख़त किए। इंडियन एक्सप्रेस के मुताबिक़ भारत के पात्र सामान पर अमेरिका में 17 प्रतिशत शुल्क लगेगा, जो बांग्लादेश, इंडोनेशिया…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today Hindi)</author>
+    <itunes:author>India News Today Hindi</itunes:author>
+    <guid isPermaLink="false">india-news-today-hindi-2026-12-15</guid>
+    <pubDate>Tue, 15 Dec 2026 07:15:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-15.mp3" length="2634127" type="audio/mpeg"/>
+    <itunes:duration>00:03:39</itunes:duration>
+    <itunes:image href="https://tiwarishashank.github.io/india-news-today-hindi/cover-hindi-v2.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>मियामी में मोदी-ट्रंप मुलाक़ात, बंगाल की कोयला खदान में 50 से ज़्यादा फंसे | सोम, 14 दिसंबर</title>
     <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-14.html</link>
