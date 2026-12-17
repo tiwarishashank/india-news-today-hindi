@@ -8,7 +8,7 @@
   <itunes:summary>भारत की ताज़ा ख़बरें रोज़, दो-तीन मिनट या उससे ज़्यादा में। इंडिया न्यूज़ टुडे हिंदी राजनीति, कारोबार और बाज़ार, मनोरंजन और क्रिकेट का संक्षिप्त रोज़ाना बुलेटिन है। होस्ट हैं निशा। ख़बरें प्रतिष्ठित भारतीय समाचार स्रोतों से ली जाती हैं और जाँच के बाद ही आती हैं। निशा एआई आवाज़ वाली न्यूज़रीडर हैं।</itunes:summary>
   <language>hi</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Wed, 16 Dec 2026 15:18:51 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 15:16:13 +0000</lastBuildDate>
   <itunes:author>India News Today Hindi</itunes:author>
   <managingEditor>shashank.iitb@gmail.com (India News Today Hindi)</managingEditor>
   <itunes:owner><itunes:name>India News Today Hindi</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD speaking hi-IN). -->
+  <item>
+    <title>मोदी-ज़ेलेंस्की की ब्रसेल्स में मुलाक़ात, बंगाल खदान हादसे में 33 की मौत | गुरु, 17 दिसंबर</title>
+    <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-17.html</link>
+    <description>यूरोपीय संघ के साथ मुक्त व्यापार समझौते पर दस्तख़त के एक दिन बाद, प्रधानमंत्री नरेंद्र मोदी ने गुरुवार को ब्रसेल्स में यूक्रेन के राष्ट्रपति वोलोदिमिर ज़ेलेंस्की से मुलाक़ात की। इंडियन एक्सप्रेस के मुताबिक़ भारत ने युद्ध ख़त्म करने के लिए तीन हिस्सों वाला प्रस्ताव रखा है, जिसमें युद्धविराम, ऊर्जा ढांचे पर हमले रोकना, और काला सागर में जहाज़ों की सुरक्षा शामिल है। ज़ेलेंस्की ने कहा कि भारत शांति के…</description>
+    <itunes:summary>यूरोपीय संघ के साथ मुक्त व्यापार समझौते पर दस्तख़त के एक दिन बाद, प्रधानमंत्री नरेंद्र मोदी ने गुरुवार को ब्रसेल्स में यूक्रेन के राष्ट्रपति वोलोदिमिर ज़ेलेंस्की से मुलाक़ात की। इंडियन एक्सप्रेस के मुताबिक़ भारत ने युद्ध ख़त्म करने के लिए तीन हिस्सों वाला प्रस्ताव रखा है, जिसमें युद्धविराम, ऊर्जा ढांचे पर हमले रोकना, और काला सागर में जहाज़ों की सुरक्षा शामिल है। ज़ेलेंस्की ने कहा कि भारत शांति के…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today Hindi)</author>
+    <itunes:author>India News Today Hindi</itunes:author>
+    <guid isPermaLink="false">india-news-today-hindi-2026-12-17</guid>
+    <pubDate>Thu, 17 Dec 2026 07:15:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-17.mp3" length="2355139" type="audio/mpeg"/>
+    <itunes:duration>00:03:16</itunes:duration>
+    <itunes:image href="https://tiwarishashank.github.io/india-news-today-hindi/cover-hindi-v2.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>भारत-यूरोपीय संघ मुक्त व्यापार समझौता, चिनाकुड़ी खदान में 18 मौतें | बुध, 16 दिसंबर</title>
     <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-16.html</link>
