@@ -8,7 +8,7 @@
   <itunes:summary>भारत की ताज़ा ख़बरें रोज़, दो-तीन मिनट या उससे ज़्यादा में। इंडिया न्यूज़ टुडे हिंदी राजनीति, कारोबार और बाज़ार, मनोरंजन और क्रिकेट का संक्षिप्त रोज़ाना बुलेटिन है। होस्ट हैं निशा। ख़बरें प्रतिष्ठित भारतीय समाचार स्रोतों से ली जाती हैं और जाँच के बाद ही आती हैं। निशा एआई आवाज़ वाली न्यूज़रीडर हैं।</itunes:summary>
   <language>hi</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Thu, 17 Dec 2026 15:16:13 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 15:12:57 +0000</lastBuildDate>
   <itunes:author>India News Today Hindi</itunes:author>
   <managingEditor>shashank.iitb@gmail.com (India News Today Hindi)</managingEditor>
   <itunes:owner><itunes:name>India News Today Hindi</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD speaking hi-IN). -->
+  <item>
+    <title>चिनाकुड़ी में 42 मौतें, शाह-पवार मुलाक़ात और यूएस ट्रेड डील | शुक्र, 18 दिसंबर</title>
+    <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-18.html</link>
+    <description>पश्चिम बंगाल की चिनाकुड़ी कोयला खदान धमाके में मरने वालों की संख्या बढ़कर 42 हो गई है। इंडियन एक्सप्रेस और हिंदुस्तान टाइम्स के मुताबिक़ ज़हरीली गैसें, पानी भरने और खराब वेंटिलेशन की वजह से बचाव अभियान में भारी दिक़्क़त आ रही है। खदान के भीतर अब भी क़रीब 19 मज़दूर फंसे हैं।</description>
+    <itunes:summary>पश्चिम बंगाल की चिनाकुड़ी कोयला खदान धमाके में मरने वालों की संख्या बढ़कर 42 हो गई है। इंडियन एक्सप्रेस और हिंदुस्तान टाइम्स के मुताबिक़ ज़हरीली गैसें, पानी भरने और खराब वेंटिलेशन की वजह से बचाव अभियान में भारी दिक़्क़त आ रही है। खदान के भीतर अब भी क़रीब 19 मज़दूर फंसे हैं।</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today Hindi)</author>
+    <itunes:author>India News Today Hindi</itunes:author>
+    <guid isPermaLink="false">india-news-today-hindi-2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 07:15:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-18.mp3" length="2527547" type="audio/mpeg"/>
+    <itunes:duration>00:03:31</itunes:duration>
+    <itunes:image href="https://tiwarishashank.github.io/india-news-today-hindi/cover-hindi-v2.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>मोदी-ज़ेलेंस्की की ब्रसेल्स में मुलाक़ात, बंगाल खदान हादसे में 33 की मौत | गुरु, 17 दिसंबर</title>
     <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-17.html</link>
