@@ -8,7 +8,7 @@
   <itunes:summary>भारत की ताज़ा ख़बरें रोज़, दो-तीन मिनट या उससे ज़्यादा में। इंडिया न्यूज़ टुडे हिंदी राजनीति, कारोबार और बाज़ार, मनोरंजन और क्रिकेट का संक्षिप्त रोज़ाना बुलेटिन है। होस्ट हैं निशा। ख़बरें प्रतिष्ठित भारतीय समाचार स्रोतों से ली जाती हैं और जाँच के बाद ही आती हैं। निशा एआई आवाज़ वाली न्यूज़रीडर हैं।</itunes:summary>
   <language>hi</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Fri, 18 Dec 2026 15:12:57 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 15:17:04 +0000</lastBuildDate>
   <itunes:author>India News Today Hindi</itunes:author>
   <managingEditor>shashank.iitb@gmail.com (India News Today Hindi)</managingEditor>
   <itunes:owner><itunes:name>India News Today Hindi</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD speaking hi-IN). -->
+  <item>
+    <title>सोनिया गांधी पर एफआईआर, अहमदाबाद वनडे में गिल का शतक | शनि, 19 दिसंबर</title>
+    <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-19.html</link>
+    <description>दिल्ली पुलिस ने कांग्रेस नेता सोनिया गांधी के ख़िलाफ़ एक एफआईआर दर्ज की है। इंडियन एक्सप्रेस के मुताबिक़ यह मामला तुग़लक़ रोड थाने में शनिवार को दर्ज हुआ, जब दिल्ली की राउज़ एवेन्यू अदालत ने जांच के आदेश दिए। आरोप है कि 1980 में सोनिया गांधी का नाम धोखाधड़ी से मतदाता सूची में शामिल किया गया था, जबकि उन्हें भारतीय नागरिकता क़रीब तीन साल बाद 1983 में मिली। हिंदुस्तान टाइम्स के मुताबिक़ अदालत ने…</description>
+    <itunes:summary>दिल्ली पुलिस ने कांग्रेस नेता सोनिया गांधी के ख़िलाफ़ एक एफआईआर दर्ज की है। इंडियन एक्सप्रेस के मुताबिक़ यह मामला तुग़लक़ रोड थाने में शनिवार को दर्ज हुआ, जब दिल्ली की राउज़ एवेन्यू अदालत ने जांच के आदेश दिए। आरोप है कि 1980 में सोनिया गांधी का नाम धोखाधड़ी से मतदाता सूची में शामिल किया गया था, जबकि उन्हें भारतीय नागरिकता क़रीब तीन साल बाद 1983 में मिली। हिंदुस्तान टाइम्स के मुताबिक़ अदालत ने…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today Hindi)</author>
+    <itunes:author>India News Today Hindi</itunes:author>
+    <guid isPermaLink="false">india-news-today-hindi-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 07:15:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-19.mp3" length="2452628" type="audio/mpeg"/>
+    <itunes:duration>00:03:24</itunes:duration>
+    <itunes:image href="https://tiwarishashank.github.io/india-news-today-hindi/cover-hindi-v2.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>चिनाकुड़ी में 42 मौतें, शाह-पवार मुलाक़ात और यूएस ट्रेड डील | शुक्र, 18 दिसंबर</title>
     <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-18.html</link>
