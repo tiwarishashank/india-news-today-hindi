@@ -53,8 +53,15 @@ def pronounce(t):
         L=r"\u0900-\u0963\u0966-\u097F"
         t=re.sub(rf"(?<![{L}A-Za-z<\"]){w}(?![{L}A-Za-z>\"])",rep,t)
     return t
+def dehyphen(t):
+    """A hyphen between a letter and a digit (अंडर-19, 19-अंडर) makes Aarti HD pause about 0.6 s mid-phrase.
+    Speak it as a space instead (tested Dec 20, 2026: 0.59 s pause with the hyphen, none with a space).
+    Hyphens between two words (एक-दूसरे, टी-ट्वेंटी) are left alone: they read fine, and जी-ट्वेंटी gains a pause if split."""
+    L=r"\u0900-\u097FA-Za-z"
+    t=re.sub(rf"(?<=[{L}])[-\u2010-\u2015](?=[0-9\u0966-\u096F])"," ",t)
+    return re.sub(rf"(?<=[0-9\u0966-\u096F])[-\u2010-\u2015](?=[{L}])"," ",t)
 def ssml(paras):
-    body='<break time="700ms"/>'.join(pronounce(html.escape(p,quote=False)) for p in paras)
+    body='<break time="700ms"/>'.join(pronounce(dehyphen(html.escape(p,quote=False))) for p in paras)
     return (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="{TTS_LANG}">'
             f'<voice name="{VOICE}" parameters="enhancePronunciation=true"><lang xml:lang="{TTS_LANG}">{body}</lang></voice></speak>')
 def speech_key():
