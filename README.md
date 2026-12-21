@@ -18,7 +18,7 @@ cd /workspace/india-news-today-hindi && python3 publish.py scripts/2026-12-06.tx
 
 ## Where things go
 - Script: `scripts/YYYY-MM-DD.txt`, plain Hindi text in Devanagari, paragraphs separated by blank lines, no markdown or lists. Write it before running the command.
-- Sources: `sources/YYYY-MM-DD.txt`, the article URLs behind each story (Indian Express, Hindustan Times, Business Standard, Times of India, BCCI only).
+- Sources: `sources/YYYY-MM-DD.txt`, the article URLs behind each story (Indian Express, Hindustan Times, Business Standard, Times of India, BCCI, The Hindu, The Economic Times, Deccan Herald only).
 - Output: `episodes/YYYY-MM-DD.mp3`, `episodes/YYYY-MM-DD.html`, `episodes.json`, `feed.xml` (all written by `publish.py`).
 - Speech-to-text report for each episode: `python3 tools/stt_check.py episodes/DATE.mp3 scripts/DATE.txt --json qa/stt-DATE.json`, saved in `qa/`.
 
