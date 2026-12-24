@@ -8,7 +8,7 @@
   <itunes:summary>भारत की ताज़ा ख़बरें रोज़, दो-तीन मिनट या उससे ज़्यादा में। इंडिया न्यूज़ टुडे हिंदी राजनीति, कारोबार और बाज़ार, मनोरंजन और क्रिकेट का संक्षिप्त रोज़ाना बुलेटिन है। होस्ट हैं निशा। ख़बरें प्रतिष्ठित भारतीय समाचार स्रोतों से ली जाती हैं और जाँच के बाद ही आती हैं। निशा एआई आवाज़ वाली न्यूज़रीडर हैं।</itunes:summary>
   <language>hi</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Wed, 23 Dec 2026 15:19:28 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 15:18:37 +0000</lastBuildDate>
   <itunes:author>India News Today Hindi</itunes:author>
   <managingEditor>shashank.iitb@gmail.com (India News Today Hindi)</managingEditor>
   <itunes:owner><itunes:name>India News Today Hindi</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD speaking hi-IN). -->
+  <item>
+    <title>बैंकिंग एफडीआई बिल, अमेरिकी टैरिफ़ पर आरबीआई और किंग रिलीज़ | गुरु, 24 दिसंबर</title>
+    <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-24.html</link>
+    <description>वित्त मंत्री निर्मला सीतारमण ने गुरुवार को लोकसभा में बैंकिंग कॉरपोरेट गवर्नेंस रिफॉर्म्स बिल पेश किया। बिज़नेस स्टैंडर्ड के मुताबिक़ इस विधेयक में सरकारी बैंकों में प्रत्यक्ष विदेशी निवेश की सीमा 20 फ़ीसदी से बढ़ाकर 49 फ़ीसदी करने का प्रस्ताव है, जबकि किसी एक शेयरधारक के वोटिंग अधिकार की सीमा 10 फ़ीसदी ही रखी गई है। पेश होने के तुरंत बाद विधेयक को जांच के लिए संसद की वित्त संबंधी स्थायी समिति को…</description>
+    <itunes:summary>वित्त मंत्री निर्मला सीतारमण ने गुरुवार को लोकसभा में बैंकिंग कॉरपोरेट गवर्नेंस रिफॉर्म्स बिल पेश किया। बिज़नेस स्टैंडर्ड के मुताबिक़ इस विधेयक में सरकारी बैंकों में प्रत्यक्ष विदेशी निवेश की सीमा 20 फ़ीसदी से बढ़ाकर 49 फ़ीसदी करने का प्रस्ताव है, जबकि किसी एक शेयरधारक के वोटिंग अधिकार की सीमा 10 फ़ीसदी ही रखी गई है। पेश होने के तुरंत बाद विधेयक को जांच के लिए संसद की वित्त संबंधी स्थायी समिति को…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today Hindi)</author>
+    <itunes:author>India News Today Hindi</itunes:author>
+    <guid isPermaLink="false">india-news-today-hindi-2026-12-24</guid>
+    <pubDate>Thu, 24 Dec 2026 07:15:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-24.mp3" length="2355766" type="audio/mpeg"/>
+    <itunes:duration>00:03:16</itunes:duration>
+    <itunes:image href="https://tiwarishashank.github.io/india-news-today-hindi/cover-hindi-v2.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>संसद से अतिरिक्त ख़र्च मंज़ूर, राजकोट में भारत की श्रीलंका पर जीत | बुध, 23 दिसंबर</title>
     <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-23.html</link>
