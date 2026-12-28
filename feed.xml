@@ -8,7 +8,7 @@
   <itunes:summary>भारत की ताज़ा ख़बरें रोज़, दो-तीन मिनट या उससे ज़्यादा में। इंडिया न्यूज़ टुडे हिंदी राजनीति, कारोबार और बाज़ार, मनोरंजन और क्रिकेट का संक्षिप्त रोज़ाना बुलेटिन है। होस्ट हैं निशा। ख़बरें प्रतिष्ठित भारतीय समाचार स्रोतों से ली जाती हैं और जाँच के बाद ही आती हैं। निशा एआई आवाज़ वाली न्यूज़रीडर हैं।</itunes:summary>
   <language>hi</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Sun, 27 Dec 2026 15:19:15 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 15:18:20 +0000</lastBuildDate>
   <itunes:author>India News Today Hindi</itunes:author>
   <managingEditor>shashank.iitb@gmail.com (India News Today Hindi)</managingEditor>
   <itunes:owner><itunes:name>India News Today Hindi</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD speaking hi-IN). -->
+  <item>
+    <title>शेख़ हसीना की वापसी सीमा पर अटकी, संसद में जीएसटी बिल पास | सोम, 28 दिसंबर</title>
+    <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-28.html</link>
+    <description>बांग्लादेश की अपदस्थ प्रधानमंत्री शेख़ हसीना की स्वदेश वापसी की कोशिश सोमवार को सीमा पर ही रुक गई। हिंदुस्तान टाइम्स के मुताबिक़ 79 साल की अवामी लीग नेता कोलकाता से पेट्रापोल लैंड पोर्ट पहुंचीं, लेकिन उनका कहना है कि उन्हें बेनापोल की तरफ़ से प्रवेश नहीं दिया गया। बेनापोल में पथराव की ख़बरों के बीच उन्हें लौटना पड़ा। हसीना ने पत्रकारों से कहा कि उन्हें अपनी मातृभूमि लौटने से कोई नहीं रोक सकता, और…</description>
+    <itunes:summary>बांग्लादेश की अपदस्थ प्रधानमंत्री शेख़ हसीना की स्वदेश वापसी की कोशिश सोमवार को सीमा पर ही रुक गई। हिंदुस्तान टाइम्स के मुताबिक़ 79 साल की अवामी लीग नेता कोलकाता से पेट्रापोल लैंड पोर्ट पहुंचीं, लेकिन उनका कहना है कि उन्हें बेनापोल की तरफ़ से प्रवेश नहीं दिया गया। बेनापोल में पथराव की ख़बरों के बीच उन्हें लौटना पड़ा। हसीना ने पत्रकारों से कहा कि उन्हें अपनी मातृभूमि लौटने से कोई नहीं रोक सकता, और…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today Hindi)</author>
+    <itunes:author>India News Today Hindi</itunes:author>
+    <guid isPermaLink="false">india-news-today-hindi-2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 07:15:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-28.mp3" length="2453882" type="audio/mpeg"/>
+    <itunes:duration>00:03:24</itunes:duration>
+    <itunes:image href="https://tiwarishashank.github.io/india-news-today-hindi/cover-hindi-v2.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>शेख़ हसीना की सोमवार को वतन वापसी, श्रीनगर में दशक की सबसे भारी बर्फ़बारी | रवि, 27 दिसंबर</title>
     <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-27.html</link>
