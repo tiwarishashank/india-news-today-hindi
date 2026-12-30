@@ -8,7 +8,7 @@
   <itunes:summary>भारत की ताज़ा ख़बरें रोज़, दो-तीन मिनट या उससे ज़्यादा में। इंडिया न्यूज़ टुडे हिंदी राजनीति, कारोबार और बाज़ार, मनोरंजन और क्रिकेट का संक्षिप्त रोज़ाना बुलेटिन है। होस्ट हैं निशा। ख़बरें प्रतिष्ठित भारतीय समाचार स्रोतों से ली जाती हैं और जाँच के बाद ही आती हैं। निशा एआई आवाज़ वाली न्यूज़रीडर हैं।</itunes:summary>
   <language>hi</language>
   <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Tue, 29 Dec 2026 15:12:13 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 15:26:18 +0000</lastBuildDate>
   <itunes:author>India News Today Hindi</itunes:author>
   <managingEditor>shashank.iitb@gmail.com (India News Today Hindi)</managingEditor>
   <itunes:owner><itunes:name>India News Today Hindi</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD speaking hi-IN). -->
+  <item>
+    <title>संसद का शीतकालीन सत्र खत्म, यूपी सीटों पर सपा और कांग्रेस में टकराव | बुध, 30 दिसंबर</title>
+    <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-30.html</link>
+    <description>आज संसद का शीतकालीन सत्र खत्म हो गया। लोकसभा और राज्यसभा, दोनों की बैठक अनिश्चितकाल के लिए स्थगित कर दी गई। द हिंदू के मुताबिक़ लोकसभा अध्यक्ष ओम बिरला ने बताया कि 21 दिसंबर को शुरू हुए सत्र में लोकसभा ने तय समय से 41 फ़ीसदी ज़्यादा काम किया। लोकसभा में सात विधेयक पास हुए और आदिवासियों के अधिकारों पर चर्चा हुई।</description>
+    <itunes:summary>आज संसद का शीतकालीन सत्र खत्म हो गया। लोकसभा और राज्यसभा, दोनों की बैठक अनिश्चितकाल के लिए स्थगित कर दी गई। द हिंदू के मुताबिक़ लोकसभा अध्यक्ष ओम बिरला ने बताया कि 21 दिसंबर को शुरू हुए सत्र में लोकसभा ने तय समय से 41 फ़ीसदी ज़्यादा काम किया। लोकसभा में सात विधेयक पास हुए और आदिवासियों के अधिकारों पर चर्चा हुई।</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today Hindi)</author>
+    <itunes:author>India News Today Hindi</itunes:author>
+    <guid isPermaLink="false">india-news-today-hindi-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 07:22:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-30.mp3" length="2235394" type="audio/mpeg"/>
+    <itunes:duration>00:03:06</itunes:duration>
+    <itunes:image href="https://tiwarishashank.github.io/india-news-today-hindi/cover-hindi-v2.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>बांग्लादेश ने भारतीय उच्चायुक्त को तलब किया, होर्मुज़ में भारतीय नाविक की मौत | मंगल, 29 दिसंबर</title>
     <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-29.html</link>
