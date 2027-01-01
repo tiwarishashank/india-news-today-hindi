@@ -7,8 +7,8 @@
   <description>भारत की ताज़ा ख़बरें रोज़, दो-तीन मिनट या उससे ज़्यादा में। इंडिया न्यूज़ टुडे हिंदी राजनीति, कारोबार और बाज़ार, मनोरंजन और क्रिकेट का संक्षिप्त रोज़ाना बुलेटिन है। होस्ट हैं निशा। ख़बरें प्रतिष्ठित भारतीय समाचार स्रोतों से ली जाती हैं और जाँच के बाद ही आती हैं। निशा एआई आवाज़ वाली न्यूज़रीडर हैं।</description>
   <itunes:summary>भारत की ताज़ा ख़बरें रोज़, दो-तीन मिनट या उससे ज़्यादा में। इंडिया न्यूज़ टुडे हिंदी राजनीति, कारोबार और बाज़ार, मनोरंजन और क्रिकेट का संक्षिप्त रोज़ाना बुलेटिन है। होस्ट हैं निशा। ख़बरें प्रतिष्ठित भारतीय समाचार स्रोतों से ली जाती हैं और जाँच के बाद ही आती हैं। निशा एआई आवाज़ वाली न्यूज़रीडर हैं।</itunes:summary>
   <language>hi</language>
-  <copyright>© 2026 Shashank Tiwari</copyright>
-  <lastBuildDate>Thu, 31 Dec 2026 15:29:06 +0000</lastBuildDate>
+  <copyright>© 2027 Shashank Tiwari</copyright>
+  <lastBuildDate>Fri, 01 Jan 2027 15:14:58 +0000</lastBuildDate>
   <itunes:author>India News Today Hindi</itunes:author>
   <managingEditor>shashank.iitb@gmail.com (India News Today Hindi)</managingEditor>
   <itunes:owner><itunes:name>India News Today Hindi</itunes:name><itunes:email>shashank.iitb@gmail.com</itunes:email></itunes:owner>
@@ -18,6 +18,21 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <!-- Synthetic voice: Nisha (Microsoft Azure text-to-speech, en-IN-Aarti DragonHD speaking hi-IN). -->
+  <item>
+    <title>गुरेज़ हिमस्खलन में मौतें बढ़ीं, परिसीमन आयोग ने काम शुरू किया | शुक्र, 1 जनवरी</title>
+    <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2027-01-01.html</link>
+    <description>जम्मू-कश्मीर के गुरेज़ सेक्टर में हिमस्खलन से मरने वालों की संख्या और बढ़ गई है। द हिंदू के मुताबिक़ गुंड गुल शेख़ गांव में अब तक 47 लोगों की मौत हो चुकी है, और आठ लोग अब भी लापता हैं। सेना की आठ टीमें क़रीब दस घंटे पैदल चलकर शुक्रवार को गांव तक पहुंचीं, और अब तक 107 लोगों को बचाया जा चुका है। इसी बीच नियंत्रण रेखा के पास एक और गांव, अब्दुलाहन, में भी हिमस्खलन का पता चला है, जहां से 13 शव निकाले…</description>
+    <itunes:summary>जम्मू-कश्मीर के गुरेज़ सेक्टर में हिमस्खलन से मरने वालों की संख्या और बढ़ गई है। द हिंदू के मुताबिक़ गुंड गुल शेख़ गांव में अब तक 47 लोगों की मौत हो चुकी है, और आठ लोग अब भी लापता हैं। सेना की आठ टीमें क़रीब दस घंटे पैदल चलकर शुक्रवार को गांव तक पहुंचीं, और अब तक 107 लोगों को बचाया जा चुका है। इसी बीच नियंत्रण रेखा के पास एक और गांव, अब्दुलाहन, में भी हिमस्खलन का पता चला है, जहां से 13 शव निकाले…</itunes:summary>
+    <author>shashank.iitb@gmail.com (India News Today Hindi)</author>
+    <itunes:author>India News Today Hindi</itunes:author>
+    <guid isPermaLink="false">india-news-today-hindi-2027-01-01</guid>
+    <pubDate>Fri, 01 Jan 2027 07:15:00 -0800</pubDate>
+    <enclosure url="https://tiwarishashank.github.io/india-news-today-hindi/episodes/2027-01-01.mp3" length="2574881" type="audio/mpeg"/>
+    <itunes:duration>00:03:35</itunes:duration>
+    <itunes:image href="https://tiwarishashank.github.io/india-news-today-hindi/cover-hindi-v2.jpg"/>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>गुरेज़ में हिमस्खलन से 31 की मौत, परिसीमन आयोग पर राहुल का हमला | गुरु, 31 दिसंबर</title>
     <link>https://tiwarishashank.github.io/india-news-today-hindi/episodes/2026-12-31.html</link>
